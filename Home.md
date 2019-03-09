@@ -17,7 +17,7 @@ This helps to maximize office production since it gives the patients the freedom
 
 			Open	Close
 
-_Monday-Thursday_ **10 am - 6 pm**
+_Monday-Thursday_ **10 am - 4 pm**
 
 _Friday And Saturday_ **8  am - 3 pm**
 
