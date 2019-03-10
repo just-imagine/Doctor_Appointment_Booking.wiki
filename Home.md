@@ -19,7 +19,7 @@ This helps to maximise office production since it gives the patients the freedom
 
 _Monday-Thursday_ **10 am - 6 pm**
 
-_Friday And Saturday_ **  am - 3 pm**
+_Friday And Saturday_ **9 am - 3 pm**
 
 _Sunday_  **9  am - 1 pm**
 
