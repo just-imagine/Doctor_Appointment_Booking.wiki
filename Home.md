@@ -24,6 +24,8 @@ _Friday And Saturday_ **  am - 3 pm**
 _Sunday_  **9  am - 1 pm**
 
 ### Features :
+ 1. Ability to book an appointment for a month in Advance   
+
 
 
 ###  Limitations : 
