@@ -28,7 +28,7 @@ _Sunday_  **9  am - 1 pm**
  2.Account deletion
  3.Notification system
  4.Ability to cancel bookings
- 5.Request prescription.
+ 
 
 
 
