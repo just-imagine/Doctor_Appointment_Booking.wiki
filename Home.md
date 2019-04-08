@@ -24,9 +24,12 @@ _Friday And Saturday_ **9 am - 3 pm**
 _Sunday_  **9  am - 1 pm**
 
 ### Features :
- 1.Ability to book an appointment  2 weeks in Advance
+ 1.Ability to book an appointment  1 year in Advance
+
  2.Account deletion
+
  3.Notification system
+
  4.Ability to cancel bookings
  
 ###  Limitations : 
@@ -34,3 +37,4 @@ _Sunday_  **9  am - 1 pm**
 
 ### Requirements
 Android 5.1 or better
+Internet Connection
