@@ -37,4 +37,5 @@ _Sunday_  **9  am - 1 pm**
 
 ### Requirements
 Android 5.1 or better
-Internet Connection
+
+Stable Internet Connection
