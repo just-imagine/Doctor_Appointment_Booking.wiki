@@ -31,6 +31,12 @@ _Sunday_  **9  am - 1 pm**
  3.Notification system
 
  4.Ability to cancel bookings
+
+ 5.Weekly View(Doctor Side)
+
+ 6. Daily Progress(Doctor Side)
+
+ 7.Appointment Checkout(Doctor Side)
  
 ###  Limitations : 
  Works only for Android
