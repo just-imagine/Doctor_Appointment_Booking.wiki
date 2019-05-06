@@ -34,7 +34,7 @@ _Sunday_  **9  am - 1 pm**
 
  5.Weekly View(Doctor Side)
 
- 6. Daily Progress(Doctor Side)
+6. Daily Progress(Doctor Side)
 
  7.Appointment Checkout(Doctor Side)
  
