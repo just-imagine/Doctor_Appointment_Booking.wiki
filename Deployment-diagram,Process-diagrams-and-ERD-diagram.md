@@ -10,12 +10,14 @@
 ## Class_Diagram
 ![sVcClassDiagram](https://user-images.githubusercontent.com/47916559/58551201-cbfd3480-820f-11e9-93ec-4ed3047100d8.png)
 
-# Process Diagrams
+# Proces_Flow Diagrams
 
-## Booking Slot Process
+## Booking Slot Process Flow
 ![sVcBookingProgFlow](https://user-images.githubusercontent.com/47916559/58551200-cb649e00-820f-11e9-9c81-8fefbb1ae5c5.png)
-## Viewing slots process flow
+## Viewing Slots Process flow
 ![sVcViewSlotsProgFlow](https://user-images.githubusercontent.com/47916559/58551202-cbfd3480-820f-11e9-8c5c-096022a2fa3a.png)
+
+## Cancelling Process Flow
 
 # Old_versions
 
