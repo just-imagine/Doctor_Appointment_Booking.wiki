@@ -1,3 +1,3 @@
-[acceptancecrioupdated.pdf](https://github.com/just-imagine/Doctor_Appointment_Booking/files/3147844/acceptancecrioupdated.pdf)
- ## Revised_Version
-[AcceptanceCriOUpdated.pdf](https://github.com/just-imagine/Doctor_Appointment_Booking/files/3232063/AcceptanceCriOUpdated.pdf)
+# ACCEPTANCE CRITERIA
+
+[AcceptanceCriovDS.pdf](https://github.com/just-imagine/Calendar/files/3236206/AcceptanceCriovDS.pdf)
