@@ -9,6 +9,10 @@
 
 ![ComponentDiag](https://user-images.githubusercontent.com/47916559/58620860-6456f000-82c8-11e9-8b38-d463880301e4.png)
 
+##Simple View Component diagram
+
+![SimpleComponet](https://user-images.githubusercontent.com/47916559/58621874-9c5f3280-82ca-11e9-9460-f87c3ae2eedf.png)
+
 ## Class_Diagram
 ![sVcClassDiagram](https://user-images.githubusercontent.com/47916559/58551201-cbfd3480-820f-11e9-93ec-4ed3047100d8.png)
 
