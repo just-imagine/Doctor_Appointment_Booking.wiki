@@ -5,9 +5,9 @@
 ## ERD diagram 
 ![sVERD](https://user-images.githubusercontent.com/47916559/58551205-cd2e6180-820f-11e9-811d-4a5575c22d34.png)
 
-## Component_Diagram_ COMING SOON!!
-will be refined
-![vSCompoDiag](https://user-images.githubusercontent.com/47916559/58599040-d99dd300-827e-11e9-9920-50bdc750a3cc.png)
+## Component_Diagram
+
+![ComponentDiag](https://user-images.githubusercontent.com/47916559/58620860-6456f000-82c8-11e9-8b38-d463880301e4.png)
 
 ## Class_Diagram
 ![sVcClassDiagram](https://user-images.githubusercontent.com/47916559/58551201-cbfd3480-820f-11e9-93ec-4ed3047100d8.png)
