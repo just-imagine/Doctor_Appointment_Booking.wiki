@@ -7,9 +7,11 @@
 
 ## Component_Diagram
 
+## Higher Component diagram
+
 ![ComponentDiag](https://user-images.githubusercontent.com/47916559/58620860-6456f000-82c8-11e9-8b38-d463880301e4.png)
 
-##Simple View Component diagram
+## Simple View Component diagram
 
 ![SimpleComponet](https://user-images.githubusercontent.com/47916559/58621874-9c5f3280-82ca-11e9-9460-f87c3ae2eedf.png)
 
